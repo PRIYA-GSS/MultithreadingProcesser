@@ -1,0 +1,14 @@
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\bin\Debug\net9.0\Multithreading FileProcessor.exe
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\bin\Debug\net9.0\Multithreading FileProcessor.deps.json
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\bin\Debug\net9.0\Multithreading FileProcessor.runtimeconfig.json
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\bin\Debug\net9.0\Multithreading FileProcessor.dll
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\bin\Debug\net9.0\Multithreading FileProcessor.pdb
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.AssemblyInfoInputs.cache
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.AssemblyInfo.cs
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.csproj.CoreCompileInputs.cache
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.dll
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\refint\Multithreading FileProcessor.dll
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.pdb
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\Multithreading FileProcessor.genruntimeconfig.cache
+C:\Users\PhaniPriya\OneDrive\Multithreading FileProcessor\obj\Debug\net9.0\ref\Multithreading FileProcessor.dll
